@@ -1,0 +1,12 @@
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/util/PromptBuilder.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/dto/ChatRequest.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/dto/RepoAnalyzeRequest.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/dto/RepoAnalyzeResponse.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/controller/HealthController.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/service/GitHubService.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/service/OllamaService.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/controller/RepoController.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/dto/ChatResponse.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/dto/GitHubFileNode.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/service/RepositoryAnalyzerService.java
+/home/raghav/Desktop/git-hub-explainer-chatbot/github-explainer-backend/src/main/java/com/explainer/GitHubExplainerApplication.java
